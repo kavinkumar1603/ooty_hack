@@ -1,0 +1,1 @@
+self.onmessage=async r=>{const{id:a,buffer:e}=r.data;try{const s=await crypto.subtle.digest("SHA-256",e),t=Array.from(new Uint8Array(s)).map(o=>o.toString(16).padStart(2,"0")).join("");self.postMessage({id:a,hash:t})}catch(s){self.postMessage({id:a,error:s instanceof Error?s.message:"Hashing failed"})}};
