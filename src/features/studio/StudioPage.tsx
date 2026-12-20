@@ -304,10 +304,10 @@ export function StudioPage() {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            className="pointer-events-none fixed inset-0 z-50 flex items-center justify-center bg-[#0E110C]/88 backdrop-blur-md"
+            className="pointer-events-none fixed inset-0 z-50 flex items-center justify-center bg-[#0D1210]/88 backdrop-blur-md"
           >
-            <div className="rounded-2xl border-2 border-dashed border-[#B8C97E] px-12 py-10 text-center text-white">
-              <p className="font-mono text-xs uppercase tracking-widest text-[#B8C97E]">
+            <div className="rounded-2xl border-2 border-dashed border-[#24A17B] px-12 py-10 text-center text-white">
+              <p className="font-mono text-xs uppercase tracking-widest text-[#24A17B]">
                 Smart Drop
               </p>
               <p className="mt-2 font-display text-2xl font-bold">
@@ -366,7 +366,7 @@ export function StudioPage() {
           const visualBanner = (
             <div
               className={clsx(
-                "relative overflow-hidden bg-[#141710] text-white",
+                "relative overflow-hidden bg-[#0D1210] text-white",
                 sec.layout === "banner-top"
                   ? "min-h-[210px] w-full"
                   : "min-h-[260px] lg:col-span-4 lg:min-h-full"
@@ -382,8 +382,8 @@ export function StudioPage() {
                 className={clsx(
                   "absolute inset-0",
                   sec.layout === "banner-top"
-                    ? "bg-gradient-to-r from-[#0E110C]/90 via-[#0E110C]/55 to-[#0E110C]/80"
-                    : "bg-gradient-to-t from-[#0E110C]/92 via-[#0E110C]/40 to-[#0E110C]/25"
+                    ? "bg-gradient-to-r from-[#0D1210]/90 via-[#0D1210]/55 to-[#0D1210]/80"
+                    : "bg-gradient-to-t from-[#0D1210]/92 via-[#0D1210]/40 to-[#0D1210]/25"
                 )}
               />
               <div
@@ -399,14 +399,14 @@ export function StudioPage() {
                     {sec.index}
                   </span>
                   {sec.layout !== "banner-top" && (
-                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-black/45 text-[#B8C97E] backdrop-blur-md">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-black/45 text-[#24A17B] backdrop-blur-md">
                       <sec.Icon className="h-4 w-4" />
                     </span>
                   )}
                 </div>
 
                 <div>
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#B8C97E] px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase text-[#141710]">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#24A17B] px-2.5 py-0.5 font-mono text-[10px] font-bold uppercase text-[#0D1210]">
                     {sec.kind}
                   </span>
                   <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-white">
@@ -460,7 +460,7 @@ export function StudioPage() {
                     type="button"
                     disabled={readyCount === 0}
                     onClick={() => analyseSection(sec.kind)}
-                    className="rounded-full bg-[#B8C97E] px-4 py-1.5 text-xs font-bold text-[#141710] transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
+                    className="rounded-full bg-[#24A17B] px-4 py-1.5 text-xs font-bold text-[#0D1210] transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
                   >
                     {sec.buttonLabel} ({readyCount}) →
                   </button>
@@ -642,7 +642,7 @@ export function StudioPage() {
 
       {/* Floating Bottom Dock */}
       <div className="fixed bottom-5 left-1/2 z-30 w-[calc(100%-2rem)] max-w-2xl -translate-x-1/2">
-        <div className="flex items-center justify-between gap-3 rounded-full border border-white/15 bg-[#141710]/95 px-5 py-2.5 text-white shadow-2xl backdrop-blur-md">
+        <div className="flex items-center justify-between gap-3 rounded-full border border-white/15 bg-[#0D1210]/95 px-5 py-2.5 text-white shadow-2xl backdrop-blur-md">
           <div className="flex items-center gap-3 font-mono text-[11px] text-white/80 tabular-nums">
             <span>{totalReady} ready</span>
             <span className="text-white/30">|</span>
@@ -663,7 +663,7 @@ export function StudioPage() {
               type="button"
               disabled={totalReady === 0}
               onClick={analyseAll}
-              className="rounded-full bg-[#B8C97E] px-5 py-1.5 text-xs font-bold text-[#141710] transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
+              className="rounded-full bg-[#24A17B] px-5 py-1.5 text-xs font-bold text-[#0D1210] transition-opacity hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-40"
             >
               Analyse All ({totalReady}) →
             </button>

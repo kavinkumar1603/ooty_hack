@@ -84,6 +84,36 @@
   font-weight: 400;
 }
 
+.hero-outlined-word {
+  position: relative;
+  display: inline-block;
+  font-family: "Plus Jakarta Sans", "Poppins", sans-serif;
+  font-weight: 800;
+  line-height: 0.92;
+  letter-spacing: 0.06em;
+  color: transparent;
+  -webkit-text-stroke: 1.75px rgba(244, 242, 232, 0.92);
+  user-select: none;
+}
+
+.hero-outlined-word::after {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  color: #24a17b;
+  -webkit-text-stroke: 0 transparent;
+  clip-path: inset(52% 0 0 0);
+  pointer-events: none;
+}
+
+.hero-index-outline {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 700;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(36, 161, 123, 0.85);
+}
+
 /* Subtle horizontal marquee */
 @keyframes editorial-marquee {
   0% {
